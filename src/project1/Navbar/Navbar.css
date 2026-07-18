@@ -1,0 +1,35 @@
+.navbar{
+    display:flex;
+    align-items:center;
+    width:90%;
+    padding:15px 40px;
+    border-top:1px solid #ccc;
+    border-bottom:1px solid #ccc;
+}
+
+.left{
+    flex:1;
+}
+
+.nav-links{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    a{
+        text-decoration: none;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: larger;
+        color: black;
+    }
+}
+
+.icons{
+    flex:1;
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+    i{
+        background-color: #ccc;
+    }
+}

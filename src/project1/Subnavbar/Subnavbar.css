@@ -1,0 +1,16 @@
+.subnav{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:40px;
+    border-bottom: 1px solid #ccc;
+    
+    
+    a{
+       text-decoration: none; 
+       color: black;
+       
+    }
+  
+}
